@@ -23,7 +23,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "typescript": "^7.1.2"
   }
 }
